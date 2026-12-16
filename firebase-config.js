@@ -1,0 +1,2 @@
+export const config={apiKey:'AIzaSyAW_hW5tEp1yHLGrqsKN-DP91Ir5MTQXgI',authDomain:'cos1-final-ritual.firebaseapp.com',projectId:'cos1-final-ritual',databaseURL:'https://cos1-final-ritual-default-rtdb.firebaseio.com',storageBucket:'cos1-final-ritual.firebasestorage.app',messagingSenderId:'662240751380',appId:'1:662240751380:web:db2544c787e3c1a9279c01'};
+export const hostUID='1icrPUMFN4g7lzLVsF3UPrClR6o1';
